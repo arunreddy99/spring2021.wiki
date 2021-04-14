@@ -1,4 +1,4 @@
-# Mobile ICP#
+# Mobile ICP
 
 ***
 ## Earthquake Info
