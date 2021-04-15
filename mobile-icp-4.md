@@ -10,7 +10,7 @@ Created an mobile application to access different mobile hardware components lik
 ![](https://github.com/arunreddy99/spring2021/blob/main/mobile%20icp11/Documentation/Screenshot%20(24).png)
 
 ### Main
-This is the layout for the home page of the application
+This is the java code for the main page
 
 
 ![](https://github.com/arunreddy99/spring2021/blob/main/mobile%20icp11/Documentation/Screenshot%20(25).png)
