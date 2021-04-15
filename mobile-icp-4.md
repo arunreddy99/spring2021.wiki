@@ -37,7 +37,7 @@ This is the java code for audio recording activity.
 
 ![](https://github.com/arunreddy99/spring2021/blob/main/mobile%20icp11/Documentation/Screenshot%20(31).png)
 
-![](https://github.com/arunreddy99/spring2021/blob/main/mobile%20icp11/Documentation/Screenshot%20(22).png)
+![](https://github.com/arunreddy99/spring2021/blob/main/mobile%20icp11/Documentation/Screenshot%20(32).png)
 
 ### Storage
 
