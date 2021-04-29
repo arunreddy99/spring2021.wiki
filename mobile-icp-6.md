@@ -2,7 +2,7 @@
 ***
 ## Speech to text
 
-Developed an application to interact with speech.
+Developed an medical assistant application to interact with speech.
 
 ### mainactivity.xml
 
@@ -12,11 +12,18 @@ This is the layout for the application.
 
 ### mainactivity.java
  This is the java code for the main activity.
+
+Says hello when app opens
+
 ![](https://github.com/arunreddy99/spring2021/blob/main/mobile%20icp13/Documentation/Screenshot%20(45).png)
 
 ![](https://github.com/arunreddy99/spring2021/blob/main/mobile%20icp13/Documentation/Screenshot%20(46).png)
 
+ Name and Saving name into editor object. I'm not feeling good. What should I do?
+
 ![](https://github.com/arunreddy99/spring2021/blob/main/mobile%20icp13/Documentation/Screenshot%20(47).png)
+
+Time, Medicine & thank you medical assistant
 
 ![](https://github.com/arunreddy99/spring2021/blob/main/mobile%20icp13/Documentation/Screenshot%20(48).png)
 
